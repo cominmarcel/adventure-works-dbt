@@ -1,0 +1,94 @@
+
+version: 2
+
+sources:
+  - name: adventure_works
+    description: Banco transacional Adventure Works
+    catalog: fea_academy
+    schema: adventure_works 
+    tables:
+      - name: sales_salesorderheader
+        description: Contém totais, datas, status e as chaves (IDs) das vendas
+        columns:
+          - name: salesorderid
+            data_tests:
+              - not_null
+              - unique
+
+      - name: sales_salesorderdetail
+        description: Contém os produtos comprados, quantidades e preços.
+        columns:
+          - name: salesorderdetailid
+            data_tests:
+              - not_null
+              - unique
+
+      - name: production_product
+        description: Cadastro de produtos para resgatar o nome do item vendido.
+        columns:
+          - name: productid
+            data_tests:
+              - not_null
+              - unique
+              
+      - name: sales_customer
+        description: Ponte entre o pedido e a pessoa (cliente). Possui o CustomerID e aponta para Person.
+        columns:
+          - name: customerid
+            data_tests:
+              - not_null
+              - unique
+
+      - name: person_person
+        description: Dessa tabela se extrai o FirstName e LastName de clientes e vendedores.
+        columns:
+          - name: businessentityid
+            data_tests:
+              - not_null
+              - unique
+
+      - name: person_address
+        description: Endereços. Ligado ao pedido para trazer o nome da Cidade.
+        columns:
+          - name: addressid
+            data_tests:
+              - not_null
+              - unique
+
+      - name: person_stateprovince
+        description: Estados e Províncias.
+        columns:
+          - name: stateprovinceid
+            data_tests:
+              - not_null
+              - unique
+
+      - name: person_countryregion
+        description: Países e Regiões.
+        columns:
+          - name: countryregioncode
+            data_tests:
+              - unique
+              
+      - name: sales_creditcard
+        description: Cadastro de cartões para descobrir a bandeira/tipo usado na venda.
+        columns:
+          - name: creditcardid
+            data_tests:
+              - not_null
+              - unique
+
+      - name: sales_salesreason
+        description: Cadastro de motivos de venda.
+        columns:
+          - name: salesreasonid
+            data_tests:
+              - not_null
+              - unique
+
+      - name: sales_salesorderheadersalesreason
+        description: Liga o Pedido (Header) aos diversos Motivos (Reason) que ele pode ter.
+        columns:
+          - name: salesorderid
+            data_tests:
+              - not_null
