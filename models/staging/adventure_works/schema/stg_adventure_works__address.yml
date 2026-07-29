@@ -1,0 +1,13 @@
+version: 2
+
+models:
+  - name: stg_adventure_works__address
+    description: Modelo staging para os dados dos endereços provenientes do sistema da Adventure Works.
+    columns:
+      - name: address_id
+        description: Chave primaria da tabela address
+      - name: city
+        description: Cidade do cliente
+      - name: state_province_id
+        description: Chave  estrangeira que liga o endereço ao estado 
+
