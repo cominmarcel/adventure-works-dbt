@@ -1,0 +1,15 @@
+version: 2
+
+models:
+  - name: stg_adventure_works__product
+    description: "Modelo staging que armazena os dados dos produtos da Adventure Works."
+    columns:
+      - name: product_id
+        description: "Chave primaria da tabela product."
+        data_tests:
+            - unique
+            - not_null
+      - name: name
+        description: "Nome do produto." 
+      - name: product_number
+        description: "Numero de registro do produto."

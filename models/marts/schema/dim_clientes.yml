@@ -1,0 +1,15 @@
+version: 2
+
+models:
+  - name: dim_clientes
+    description: "Tabela dimensão que armazena os dados cadastrais consolidados dos clientes da Adventure Works, abrangendo tanto clientes físicos (varejo) quanto jurídicos (lojas/atacado)."
+    columns:
+      - name: customer_id
+        description: "Chave primária que identifica unicamente o cliente no sistema."
+        data_tests:
+          - unique
+          - not_null
+      - name: person_id
+        description: "Chave que identifica a pessoa física associada ao cliente. Pode ser nula no caso de clientes puramente B2B (lojas)."
+      - name: full_name
+        description: "Nome completo do cliente. Para clientes que não possuem registro de pessoa física (B2B), exibe a descrição padrão definida na regra de negócio."

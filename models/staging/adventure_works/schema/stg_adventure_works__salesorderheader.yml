@@ -1,0 +1,25 @@
+version: 2
+
+models:
+  - name: stg_adventure_works__salesorderheader
+    description: "Modelo staging que armazena os dados detalhado dos pedidos de vendas dos produtos da Adventure Works."
+    columns:
+      - name: sales_order_id
+        description: "Chave primaria da tabela sales order header."
+        data_tests:
+          - unique
+          - not_null
+      - name: customer_id
+        description: "Chave estrangeira que liga a tabela clientes."
+      - name: ship_to_address_id
+        description: "Chave estrangeira que identifica o endereço de entrega (destino físico) do pedido de venda."
+      - name: credit_card_id
+        description: "Chave estrangeira que identifica o cartão de crédito utilizado pelo cliente para o pagamento da compra."
+      - name: order_date
+        description: "Data em que o pedido de venda foi registrado/efetuado no sistema."
+      - name: status
+        description: "Indicador do estado atual do processamento do pedido (ex: em processamento, aprovado, enviado)."
+      - name: subtotal
+        description: "Valor total apenas dos produtos do pedido, antes do cálculo e adição de impostos e frete."
+      - name: total_due
+        description: "Valor final exato que deve ser pago pelo cliente (soma do subtotal com os impostos e frete)."

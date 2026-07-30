@@ -1,0 +1,15 @@
+version: 2
+
+models:
+  - name: stg_adventure_works__salesreason
+    description: "Modelo staging que armazena os motivos e justificativas descritivas pelos quais as vendas foram realizadas."
+    columns:
+      - name: sales_reason_id
+        description: "Chave primária que identifica unicamente o motivo da venda."
+        data_tests:
+          - unique
+          - not_null
+      - name: name
+        description: "Nome ou descrição curta do motivo da venda (ex: Preço, Qualidade, Indicação)."
+      - name: reason_type
+        description: "Categoria ou tipo macro do motivo da venda (ex: Marketing, Promoção, Outros)."

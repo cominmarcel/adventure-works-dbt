@@ -1,0 +1,21 @@
+version: 2
+
+models:
+  - name: stg_adventure_works__salesorderdetail
+    description: "Modelo staging que armazena os dados detalhado dos pedidos de vendas dos produtos da Adventure Works."
+    columns:
+      - name: sales_order_detail_id
+        description: "Chave primaria da tabela sales order detail."
+        data_tests:
+          - unique
+          - not_null
+      - name: sales_order_id
+        description: "Chave estrangeira que liga a tabela sales order."
+      - name: order_qty
+        description: "Quantidade de produtos por pedidos."
+      - name: product_id
+        description: "Chave estrangeira que liga com a tabela de produtos."
+      - name: unit_price
+        description: "Preço por unidade de cada produto."
+      - name: unit_price_discount
+        description: "Percentual de desconto aplicado sobre o preço unitário."

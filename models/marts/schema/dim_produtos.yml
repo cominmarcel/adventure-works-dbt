@@ -1,0 +1,15 @@
+version: 2
+
+models:
+  - name: dim_produtos
+    description: "Tabela dimensão que armazena as informações descritivas e cadastrais dos produtos comercializados pela Adventure Works."
+    columns:
+      - name: product_id
+        description: "Chave primária que identifica unicamente cada produto no catálogo interno."
+        data_tests:
+          - unique
+          - not_null
+      - name: name
+        description: "Nome comercial do produto utilizado para exibição em catálogos e relatórios."
+      - name: product_number
+        description: "Código de identificação único do produto usado comercialmente e no controle de estoque."

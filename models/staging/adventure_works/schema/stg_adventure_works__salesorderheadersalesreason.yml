@@ -1,0 +1,15 @@
+version: 2
+
+models:
+  - name: stg_adventure_works__salesorderheadersalesreason
+    description: "Modelo staging que atua como tabela ponte (bridge), relacionando os pedidos de venda aos seus respectivos motivos de venda."
+    columns:
+      - name: sales_order_id
+        description: "Chave estrangeira que identifica o cabeçalho do pedido de venda."
+        data_tests:
+          - not_null
+
+      - name: sales_reason_id
+        description: "Chave estrangeira que identifica o motivo associado àquela venda."
+        data_tests:
+          - not_null

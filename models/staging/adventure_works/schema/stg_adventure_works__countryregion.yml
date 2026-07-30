@@ -1,0 +1,13 @@
+version: 2
+
+models:
+  - name: stg_adventure_works__countryregion
+    description: "Modelo staging para os dados dos paises, provenientes do sistema da Adventure Works."
+    columns:
+      - name: country_region_code
+        description: "Chave primaria da tabela countryregion"
+        data_tests:
+            - unique
+            - not_null
+      - name: name
+        description: "Nome do pais."

@@ -1,0 +1,17 @@
+version: 2
+
+models:
+  - name: dim_localidades
+    description: "Tabela dimensão que consolida as informações geográficas e de endereços, permitindo análises regionais por cidade, estado e país."
+    columns:
+      - name: address_id
+        description: "Chave primária que identifica unicamente o endereço de localização."
+        data_tests:
+          - unique
+          - not_null
+      - name: city
+        description: "Nome da cidade associada ao endereço."
+      - name: state_name
+        description: "Nome completo do estado ou província da região."
+      - name: country_name
+        description: "Nome do país correspondente à localização geográfica."
