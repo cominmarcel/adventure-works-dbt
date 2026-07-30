@@ -1,0 +1,13 @@
+version: 2
+
+models:
+  - name: stg_adventure_works__customer
+    description: "Modelo staging para os dados dos clientes, provenientes do sistema da Adventure Works."
+    columns:
+      - name: customer_id
+        description: "Chave primaria da tabela customer."
+        data_tests:
+            - unique
+            - not_null
+      - name: person_id
+        description: "Chave estrangeira que liga a tabela person."

@@ -1,0 +1,13 @@
+version: 2
+
+models:
+  - name: stg_adventure_works__creditcard
+    description: "Modelo staging para os dados dos cartões de credito, provenientes do sistema da Adventure Works."
+    columns:
+      - name: credit_card_id
+        description: "Chave primaria da tabela credit card"
+        data_tests:
+            - unique
+            - not_null
+      - name: card_type
+        description: "Tipo do cartão de credito"

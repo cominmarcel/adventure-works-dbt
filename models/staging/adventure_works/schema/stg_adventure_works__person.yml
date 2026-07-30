@@ -1,0 +1,19 @@
+version: 2
+
+models:
+  - name: stg_adventure_works__person
+    description: "Modelo staging que armazena os dados pessoais e demográficos (como nome e sobrenome) de todas as pessoas físicas associadas à Adventure Works. Isso inclui clientes de varejo, funcionários e contatos de negócios."
+    columns:
+      - name: business_entity_id
+        description: "Chave primaria da tabela person."
+        data_tests:
+            - unique
+            - not_null
+      - name: first_name
+        description: "Primeiro nome." 
+      - name: middle_name
+        description: "Nome do meio."
+      - name: last_name
+        description: "Ultimo nome."
+      - name: full_name
+        description: "Nome completo da pessoa, gerado a partir da concatenação do primeiro, meio e último nome."   

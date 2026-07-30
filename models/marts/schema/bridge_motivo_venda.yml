@@ -1,0 +1,18 @@
+version: 2
+
+models:
+  - name: bridge_motivo_venda
+    description: "Tabela ponte (bridge) final que resolve o relacionamento de muitos-para-muitos (N:N) entre os pedidos de venda e as suas justificativas/motivos."
+    columns:
+      - name: sales_order_id
+        description: "Chave estrangeira que identifica o cabeçalho do pedido de venda. Utilizada para filtrar os cruzamentos com a tabela de fatos (fct_venda)."
+        data_tests:
+          - not_null
+      - name: sales_reason_id
+        description: "Chave estrangeira que identifica o motivo da venda."
+        data_tests:
+          - not_null
+          - dbt_utils.relationships_where:
+              arguments:
+                to: ref('dim_motivo_vendas')
+                field: sales_reason_id

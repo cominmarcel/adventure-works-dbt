@@ -1,0 +1,12 @@
+version: 2
+
+models:
+  - name: stg_adventure_works__stateprovince
+    description: "Modelo staging para os dados dos estados, provenientes do sistema da Adventure Works."
+    columns:
+      - name: state_province_id
+        description: "Chave primaria da tabela state province."
+      - name: name
+        description: "Nome do estado"
+      - name: country_region_code
+        description: "Chave estrangeira que liga a tabela country region."

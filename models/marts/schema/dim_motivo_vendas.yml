@@ -1,0 +1,15 @@
+version: 2
+
+models:
+  - name: dim_motivo_vendas
+    description: "Tabela dimensão que armazena as justificativas e motivos descritivos pelos quais os pedidos de venda foram realizados."
+    columns:
+      - name: sales_reason_id
+        description: "Chave primária que identifica unicamente o motivo da venda."
+        data_tests:
+          - unique
+          - not_null
+      - name: name
+        description: "Nome ou descrição curta do motivo da venda (ex: Preço, Review, Indicação)."
+      - name: reason_type
+        description: "Categoria ou agrupamento macro do motivo da venda (ex: Marketing, Promoção, Outros)."

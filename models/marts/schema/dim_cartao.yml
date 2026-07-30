@@ -1,0 +1,13 @@
+version: 2
+
+models:
+  - name: dim_cartao
+    description: "Tabela dimensão que armazena os dados e características dos cartões de crédito utilizados pelos clientes."
+    columns:
+      - name: credit_card_id
+        description: "Chave primária que identifica unicamente cada cartão de crédito registrado."
+        data_tests:
+          - unique
+          - not_null
+      - name: card_type
+        description: "Bandeira ou tipo do cartão de crédito."
