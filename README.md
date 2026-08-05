@@ -35,13 +35,3 @@ Para garantir a confiabilidade dos dados e evitar que anomalias cheguem aos dash
 Atendendo a um requisito especial de negócios, foi criado um Teste Singular (Singular Test) específico para auditar o faturamento histórico. 
 A equipe de contabilidade apontou que as vendas brutas de 2011 deveriam ser exatamente **$ 12.646.112,16**. 
 O teste automatizado (`teste_auditoria_vendas_2011.sql`) cruza a `fct_vendas` e valida se o agrupamento financeiro bate milimetricamente com o valor auditado, garantindo a confiança da diretoria nos novos modelos de dados.
-
-## Como executar este projeto
-
-## Como executar o projeto
-
-Para rodar a pipeline de dados e os testes, utilize os seguintes comandos no terminal:
-
-- **Instalar dependências:** `dbt deps`
-- **Materializar os modelos:** `dbt run`
-- **Executar a suíte de testes:** `dbt test`
