@@ -22,7 +22,7 @@ with
             , salesorderdetail.product_id
             -- Informações do pedido
             , salesorderheader.order_date
-            , salesorderheader.status
+            , salesorderheader.status_descricao
             -- Metricas originais
             , salesorderdetail.order_qty
             , salesorderdetail.unit_price
