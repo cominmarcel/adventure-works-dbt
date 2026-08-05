@@ -42,4 +42,3 @@ with
 
     select *
     from transformed
-    
